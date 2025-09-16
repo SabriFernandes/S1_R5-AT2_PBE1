@@ -1,0 +1,27 @@
+[
+    {
+        "nomeUsuario": "Alexander",
+        "emailUsuario": "ALe@2009",
+        "senhaUsuario": "12345"
+    },
+    {
+        "nomeUsuario": "Sabrina",
+        "emailUsuario": "Sabri@2009",
+        "senhaUsuario": "12386197"
+    },
+    {
+        "nomeUsuario": "Maycon",
+        "emailUsuario": "eu@009",
+        "senhaUsuario": "12386197"
+    },
+    {
+        "nomeUsuario": "Ana",
+        "emailUsuario": "ana@009",
+        "senhaUsuario": "12386197"
+    },
+    {
+        "nomeUsuario": "Ana",
+        "emailUsuario": "ana@009",
+        "senhaUsuario": "12386197"
+    }
+]
